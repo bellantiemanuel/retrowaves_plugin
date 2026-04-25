@@ -1,5 +1,5 @@
 RetroWaves VST Plugin
-Signal to 8-Bit sound style converter
+signal to 8-Bit sound style converter
 
 Demo: https://youtu.be/PPqXIZ3uEuI
 
